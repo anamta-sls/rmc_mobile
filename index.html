@@ -708,16 +708,20 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
       text-align: center;
       flex-shrink: 0;
     }
-
+.cgp-hero {
+      background: linear-gradient(180deg, #102e99 0%, #153eba 100%);
+      padding: 44px 24px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      flex-shrink: 0;
+    }
     .cg-circle {
-      width: 80px;
-      height: 80px;
-      border-radius: 50%;
-      border: 2px solid rgba(255, 255, 255, .4);
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 18px
+      margin-bottom: 14px
     }
 
     .cg-title {
@@ -990,10 +994,19 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
 
     /* ── Profile ── */
     .prof-hero {
-      background: linear-gradient(135deg, var(--B) 0%, #1a4aac 100%);
-      padding: 22px 20px 64px;
-      flex-shrink: 0
-    }
+  background:
+    url("images/splashbottom.png") right center / 50% 100% no-repeat,
+    radial-gradient(
+      216.36% 100% at 50% 0%,
+      #072068 0%,
+      #1359B5 76.66%,
+      #12369F 100%
+    );
+
+  padding: 22px 20px 64px;
+  flex-shrink: 0;
+}
+    
 
     .prof-av {
       width: 56px;
@@ -1220,7 +1233,7 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
       display: none;
       flex-direction: column;
       padding: 28px 24px 24px;
-      border-radius: 50px;
+      /* border-radius: 50px; */
       overflow: hidden;
     }
 
@@ -2554,17 +2567,42 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
                 <polyline points="20 6 9 17 4 12" />
               </svg></span></button>
         </div>
-        <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div>
+                <!-- <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div> -->
 
+<div class="bnav">
+  <div class="ni" data-nav="home" onclick="go('home')">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+      stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      <polyline points="9 22 9 12 15 12 15 22" />
+    </svg>
+  </div>
+
+  <div class="ni" data-nav="history" onclick="go('history')">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+      stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10" />
+      <polyline points="12 6 12 12 16 14" />
+    </svg>
+  </div>
+
+  <div class="ni" data-nav="menu" onclick="openMenu()">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+      stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12" />
+      <line x1="3" y1="6" x2="21" y2="6" />
+      <line x1="3" y1="18" x2="21" y2="18" />
+    </svg>
+  </div>
+</div>
       </div>
 
       <div class="screen" id="hall-congrats">
 
-        <div class="cg-hero">
-          <div class="cg-circle"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#fff"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="">
-              <polyline points="20 6 9 17 4 12" />
-            </svg></div>
+        <div class="cg-hero" >
+          <div class="cg-circle">
+  <img src="images/success.png" alt="Tick" width="42" height="42">
+</div>
           <div class="cg-title">Booking Confirmed!</div>
           <div class="cg-sub">Payment received successfully</div>
           <div class="cg-divider"></div>
@@ -2932,17 +2970,16 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
                 <polyline points="20 6 9 17 4 12" />
               </svg></span></button>
         </div>
-        <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div>
+        <!-- <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div> -->
 
       </div>
 
       <div class="screen" id="water-congrats">
 
         <div class="cg-hero">
-          <div class="cg-circle"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#fff"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="">
-              <polyline points="20 6 9 17 4 12" />
-            </svg></div>
+          <div class="cg-circle">
+  <img src="images/success.png" alt="Tick" width="42" height="42">
+</div>
           <div class="cg-title">Booking Confirmed!</div>
           <div class="cg-sub">Payment received successfully</div>
           <div class="cg-divider"></div>
@@ -3301,17 +3338,16 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
                 <polyline points="20 6 9 17 4 12" />
               </svg></span></button>
         </div>
-        <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div>
+        <!-- <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div> -->
 
       </div>
 
       <div class="screen" id="septic-congrats">
 
         <div class="cg-hero">
-          <div class="cg-circle"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#fff"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="">
-              <polyline points="20 6 9 17 4 12" />
-            </svg></div>
+          <div class="cg-circle">
+  <img src="images/success.png" alt="Tick" width="42" height="42">
+</div>
           <div class="cg-title">Booking Confirmed!</div>
           <div class="cg-sub">Payment received successfully</div>
           <div class="cg-divider"></div>
@@ -3672,17 +3708,16 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
                 <polyline points="20 6 9 17 4 12" />
               </svg></span></button>
         </div>
-        <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div>
+        <!-- <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div> -->
 
       </div>
 
       <div class="screen" id="waste-congrats">
 
         <div class="cg-hero">
-          <div class="cg-circle"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#fff"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="">
-              <polyline points="20 6 9 17 4 12" />
-            </svg></div>
+          <div class="cg-circle">
+  <img src="images/success.png" alt="Tick" width="42" height="42">
+</div>
           <div class="cg-title">Booking Confirmed!</div>
           <div class="cg-sub">Payment received successfully</div>
           <div class="cg-divider"></div>
@@ -4048,17 +4083,16 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
                 <polyline points="20 6 9 17 4 12" />
               </svg></span></button>
         </div>
-        <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div>
+        <!-- <div class="pay-note">Receipt and Booking Confirmation will be generated Instantly.</div> -->
 
       </div>
 
       <div class="screen" id="fogging-congrats">
 
         <div class="cg-hero">
-          <div class="cg-circle"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#fff"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="">
-              <polyline points="20 6 9 17 4 12" />
-            </svg></div>
+          <div class="cg-circle">
+  <img src="images/success.png" alt="Tick" width="42" height="42">
+</div>
           <div class="cg-title">Request Confirmed!</div>
           <div class="cg-sub">Fogging scheduled successfully</div>
           <div class="cg-divider"></div>
@@ -4153,11 +4187,11 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
                 <p>Upload ID &amp; Address Proof</p><span>PDF, PNG, JPG up to 10MB</span>
               </div>
             </div>
-            <div style="height:80px"></div>
+            <!-- <div style="height:80px"></div> -->
           </div>
-          <div class="footer">
+          <!-- <div class="footer">
             <p>© 2026 All Rights Reserved By Ranchi Municipal Corporation<span>Powered By : SLS</span></p>
-          </div>
+          </div> -->
         </div>
         <div class="sticky-cta">
   <button class="btn-pri" onclick="go('complaint-congrats')">Register Complaint</button>
@@ -4194,7 +4228,7 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
 
       <div class="screen" id="complaint-congrats">
 
-        <div class="cg-hero">
+        <div class="cgp-hero">
           <div class="cg-circle"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#fff"
               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="">
               <polyline points="20 6 9 17 4 12" />
@@ -4301,10 +4335,36 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
               </div>
             </div>
           </div>
-          <div class="footer">
+          <!-- <div class="footer">
             <p>© 2026 All Rights Reserved By Ranchi Municipal Corporation<span>Powered By : SLS</span></p>
-          </div>
+          </div> -->
         </div>
+        <div class="bnav">
+  <div class="ni" data-nav="home" onclick="go('home')">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+      stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      <polyline points="9 22 9 12 15 12 15 22" />
+    </svg>
+  </div>
+
+  <div class="ni" data-nav="history" onclick="go('history')">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+      stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10" />
+      <polyline points="12 6 12 12 16 14" />
+    </svg>
+  </div>
+
+  <div class="ni" data-nav="menu" onclick="openMenu()">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+      stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="">
+      <line x1="3" y1="12" x2="21" y2="12" />
+      <line x1="3" y1="6" x2="21" y2="6" />
+      <line x1="3" y1="18" x2="21" y2="18" />
+    </svg>
+  </div>
+</div>
 
       </div>
 
@@ -4658,9 +4718,9 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
             </div>
 
           </div>
-          <div class="footer">
+          <!-- <div class="footer">
             <p>© 2026 All Rights Reserved By Ranchi Municipal Corporation<span>Powered By : SLS</span></p>
-          </div>
+          </div> -->
         </div>
          <div class="bnav">
   <div class="ni" data-nav="home" onclick="go('home')">
@@ -4814,9 +4874,9 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
               </div>
             </div>
           </div>
-          <div class="footer">
+          <!-- <div class="footer">
             <p>© 2026 All Rights Reserved By Ranchi Municipal Corporation<span>Powered By : SLS</span></p>
-          </div>
+          </div> -->
         </div>
          <div class="bnav">
   <div class="ni" data-nav="home" onclick="go('home')">
@@ -4855,7 +4915,7 @@ background: radial-gradient(216.36% 100% at 50% 0%, #072068 0%, #1359B5 76.66%, 
             <line x1="6" y1="6" x2="18" y2="18" />
           </svg></div>
         <div style="margin-top:30px">
-          <div class="sm-link on" onclick="go('home');closeMenu()">Home</div>
+          <div class="sm-link" onclick="go('home');closeMenu()">Home</div>
           <div class="sm-link" onclick="go('register-complaint');closeMenu()">Complaint Registration</div>
           <div class="sm-link" onclick="go('reopen-complaint');closeMenu()">Re-Open Complaint</div>
           <div class="sm-link" onclick="go('complaint-status');closeMenu()">Complaint Status</div>
